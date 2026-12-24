@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "rc": 1,
+  "branch": "rc/0.0.1-rc.1",
+  "baseMaster": "e877ce19d491d2233c6f0d6074b5d926c63cd7c2",
+  "baseTag": "v0.0.0",
+  "tasks": [
+    1
+  ],
+  "taskRepository": "ControleOnline/braspag-split-sdk-php",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/braspag-split-sdk-php": "1a53751a926e3d444a92c25786046d6511daece0"
+  },
+  "sources": {
+    "task-1": "a055aa5eda259a7536ffb20e70ec938f52fe3a07"
+  },
+  "validation": {
+    "rc1": "Pacote agents-brain-community#574 em lote (Kim 24/12): so a renomeacao agents-mcp -> agents-brain-community, sem mudanca de codigo."
+  }
+}
